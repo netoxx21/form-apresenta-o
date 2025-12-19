@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Presentation Form</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container">
+    <h1>Presentation Form</h1>
+
+    <form id="presentation-form">
+
+      <!-- Nome do aluno -->
+      <div class="form-group">
+        <label for="student-name">Student Name</label>
+        <input type="text" id="student-name" required />
+      </div>
+
+      <!-- Tema -->
+      <div class="form-group">
+        <label for="theme">Presentation Theme</label>
+        <input type="text" id="theme" required />
+      </div>
+
+      <!-- Perguntas -->
+<div class="form-group">
+  <label>Selected Questions</label>
+  <div id="questions-container" class="checkbox-group">
+    <!-- Perguntas serão geradas aqui -->
+  </div>
+</div>
+
+      <!-- Botão -->
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
